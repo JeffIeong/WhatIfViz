@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gravity · WhatIfViz Films</title><link rel="stylesheet" href="assets/gravity.css"><link rel="stylesheet" href="assets/film-nav.css"></head>
+<body data-film="gravity"><header class="film-header"><a class="brand" href="index.html">WhatIfViz <span>/ Films</span></a><nav aria-label="Films"><a aria-current="page" href="gravity.html">Gravity</a><a href="moon-escape.html">Moon Escape</a><a href="earth-tunnel.html">Earth Tunnel</a><a href="ant-size.html">Ant Size</a><a href="infinite-cats.html">Infinite Cats</a></nav></header>
+<main><h1 class="film-title">Gravity</h1><div id="hajimi">
+<style>
+#hajimi{font-variant-numeric:tabular-nums}
+#hajimi canvas{width:100%;display:block;aspect-ratio:16/9;border-radius:15px}
+#hajimi .controls,#hajimi .pair,#hajimi .choices{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px}
+#hajimi .controls input{flex:1;min-width:50px}
+#hajimi .pair>label{flex:1;min-width:150px}
+#hajimi .pair input{width:100%;display:block;margin:9px 0}
+#hajimi output{float:right;font-weight:600}
+#hajimi .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+#hajimi .stats strong{display:block;font-size:1.22em}
+#hajimi .stats small{display:block}
+#hajimi details{margin-top:16px}
+#hajimi summary{cursor:pointer}
+#hajimi .settings{margin-top:16px}
+#hajimi .choices label{display:inline-flex;gap:4px;align-items:center}
+#hajimi .choices input[type=range]{width:92px}
+#hajimi .live{margin-top:12px}
+@media(max-width:550px){#hajimi .stats{grid-template-columns:1fr 1fr}#hajimi .controls{gap:6px}#hajimi .controls input{order:5;flex-basis:100%}}
+</style>
+<div class="viewer">
+<canvas width="1280" height="720" role="img" aria-label="Hajimi the astronaut cat jumps toward a brick wall. A dotted line traces the path of the feet."></canvas>
+<div class="controls">
+<button class="btn btn-primary" id="play">Play story</button>
+<button class="btn" id="test">Test jump</button>
+<input aria-label="Story progress" type="range" min="0" max="44" step=".05" value="0" id="seek">
+<span id="clock">0:00 / 0:44</span>
+<button class="btn" id="voice" aria-pressed="true">Narration on</button>
+</div>
+<div class="stats" id="stats"></div>
+<details><summary>How are the numbers calculated?</summary>
+<p>Surface gravity relative to Earth is q = mass ratio ÷ radius ratio². Use 9.81 m/s² on Earth. Assume a spherical planet and constant gravity near its surface. Ignore air resistance and rotation.</p>
+<p>Each jump begins at 3 m/s horizontally and 4 m/s vertically. Model the feet as a point: x = 3t, y = 4t − gt²/2. The wall starts 1.25 m from takeoff, is 0.25 m thick and 1.04 m high. The feet must clear the whole top. At a collision, horizontal speed drops to zero.</p>
+<p>The readouts assume level ground without a wall. With these launch speeds, maximum height is 8/g meters, flight time is 8/g seconds, and range is 24/g meters. A ball released from rest at 2 m lands in √(4/g) seconds. The camera scales space and time for comparison. Use the readouts for physical values.</p></details>
+</div>
+<div class="settings">
+<h2>Design your planet</h2>
+<div class="choices" id="presets"><button class="btn" data-q="1">Earth gravity</button><button class="btn" data-q="0.5">½ gravity</button><button class="btn" data-q="0.16666666666666666">⅙ gravity</button></div>
+<div class="pair"><label>Mass <output id="mo"></output><input type="range" min="0.1" max="2" step="0.001" value=".5" id="mass"></label>
+<label>Radius <output id="ro"></output><input type="range" min=".7" max="1.5" step=".01" value="1" id="radius"></label></div>
+<div class="live" id="outcome" aria-live="polite"></div>
+<div class="choices"><label>Planet name <input type="text" id="name" value="Hajimi Planet" maxlength="22" size="11"></label>
+<label>Color <input id="hue" type="range" min="0" max="359" value="32"></label>
+<select id="pattern" aria-label="Planet surface"><option value="stripe">Jupiter bands</option><option value="cloud">Clouds</option><option value="crater">Craters</option></select>
+<label><input type="checkbox" id="ears" checked>Cat ears</label><label><input type="checkbox" id="ring" checked>Rings</label>
+<button class="btn" id="shuffle">Random appearance</button></div>
+</div>
+</div>
+</main><footer><a href="index.html">← All five films</a><a href="media/gravity.mp4" download>Download film · MP4 ↓</a></footer>
+<script src="assets/characters.js"></script><script src="assets/gravity.js"></script><script src="assets/gravity-controls.js"></script></body></html>

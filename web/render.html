@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>WhatIfViz frame renderer</title><canvas width="1280" height="720"></canvas>
+<script type="module">
+import { render } from '/engine/index.js'
+const ctx=document.querySelector('canvas').getContext('2d')
+let project
+window.loadProject = value => {project=value}
+window.renderAt = time => {
+ for(const scene of project.scenes){
+  if(time<scene.duration-1e-8 || scene===project.scenes.at(-1)){
+   render(ctx,project,scene,Math.min(time,scene.duration));return
+  }
+  time-=scene.duration
+ }
+}
+</script>

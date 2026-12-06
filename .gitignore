@@ -1,0 +1,9 @@
+node_modules/
+projects/
+exports/
+*.log
+.env
+.env.*
+agent/.schema-*.json
+__pycache__/
+films/media/.film-*/

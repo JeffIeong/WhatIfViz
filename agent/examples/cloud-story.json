@@ -1,0 +1,916 @@
+{
+  "status": "ready",
+  "answer": "The Moon sneezes and folds a cloud into a paper plane. Starlight hitches a ride.",
+  "sources": [],
+  "assumptions": [
+    "In this story, a lunar sneeze can fold clouds into paper planes."
+  ],
+  "modelId": "fantasy",
+  "story": {
+    "title": "When the Moon Sneezed",
+    "premise": "Whenever the Moon's nose tickles, a sneeze turns the clouds into paper planes.",
+    "scenes": [
+      {
+        "title": "A tickle on the Moon",
+        "duration": 4,
+        "narration": "The Moon's nose tickles. Ah… ah… achoo!",
+        "art": {
+          "background": "#17264D",
+          "layers": [
+            {
+              "id": "star1",
+              "kind": "star",
+              "x": 100,
+              "y": 95,
+              "w": 24,
+              "h": 24,
+              "color": "#FFE9A6",
+              "text": "",
+              "points": [],
+              "toX": 100,
+              "toY": 95,
+              "motion": "pulse"
+            },
+            {
+              "id": "star2",
+              "kind": "star",
+              "x": 608,
+              "y": 76,
+              "w": 30,
+              "h": 30,
+              "color": "#FFF1BA",
+              "text": "",
+              "points": [],
+              "toX": 608,
+              "toY": 76,
+              "motion": "pulse"
+            },
+            {
+              "id": "star3",
+              "kind": "star",
+              "x": 1120,
+              "y": 155,
+              "w": 22,
+              "h": 22,
+              "color": "#FFE9A6",
+              "text": "",
+              "points": [],
+              "toX": 1120,
+              "toY": 155,
+              "motion": "pulse"
+            },
+            {
+              "id": "star4",
+              "kind": "star",
+              "x": 565,
+              "y": 494,
+              "w": 20,
+              "h": 20,
+              "color": "#B9DFFF",
+              "text": "",
+              "points": [],
+              "toX": 565,
+              "toY": 494,
+              "motion": "pulse"
+            },
+            {
+              "id": "moonGlow",
+              "kind": "ellipse",
+              "x": 102,
+              "y": 102,
+              "w": 376,
+              "h": 376,
+              "color": "#39466A",
+              "text": "",
+              "points": [],
+              "toX": 102,
+              "toY": 102,
+              "motion": "pulse"
+            },
+            {
+              "id": "moon",
+              "kind": "ellipse",
+              "x": 130,
+              "y": 130,
+              "w": 320,
+              "h": 320,
+              "color": "#FFE5A0",
+              "text": "",
+              "points": [],
+              "toX": 130,
+              "toY": 130,
+              "motion": "still"
+            },
+            {
+              "id": "crater1",
+              "kind": "ellipse",
+              "x": 172,
+              "y": 199,
+              "w": 52,
+              "h": 42,
+              "color": "#F1CE85",
+              "text": "",
+              "points": [],
+              "toX": 172,
+              "toY": 199,
+              "motion": "still"
+            },
+            {
+              "id": "crater2",
+              "kind": "ellipse",
+              "x": 210,
+              "y": 365,
+              "w": 35,
+              "h": 29,
+              "color": "#F1CE85",
+              "text": "",
+              "points": [],
+              "toX": 210,
+              "toY": 365,
+              "motion": "still"
+            },
+            {
+              "id": "eyeLeft",
+              "kind": "path",
+              "x": 266,
+              "y": 245,
+              "w": 42,
+              "h": 20,
+              "color": "#59415A",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  35,
+                  10
+                ],
+                [
+                  0,
+                  20
+                ]
+              ],
+              "toX": 266,
+              "toY": 245,
+              "motion": "still"
+            },
+            {
+              "id": "eyeRight",
+              "kind": "path",
+              "x": 363,
+              "y": 245,
+              "w": 42,
+              "h": 20,
+              "color": "#59415A",
+              "text": "",
+              "points": [
+                [
+                  42,
+                  0
+                ],
+                [
+                  7,
+                  10
+                ],
+                [
+                  42,
+                  20
+                ]
+              ],
+              "toX": 363,
+              "toY": 245,
+              "motion": "still"
+            },
+            {
+              "id": "nose",
+              "kind": "ellipse",
+              "x": 329,
+              "y": 277,
+              "w": 38,
+              "h": 26,
+              "color": "#F49B87",
+              "text": "",
+              "points": [],
+              "toX": 329,
+              "toY": 277,
+              "motion": "pulse"
+            },
+            {
+              "id": "cheek",
+              "kind": "ellipse",
+              "x": 249,
+              "y": 291,
+              "w": 50,
+              "h": 23,
+              "color": "#F8AF94",
+              "text": "",
+              "points": [],
+              "toX": 249,
+              "toY": 291,
+              "motion": "still"
+            },
+            {
+              "id": "mouth",
+              "kind": "ellipse",
+              "x": 327,
+              "y": 319,
+              "w": 43,
+              "h": 54,
+              "color": "#70445B",
+              "text": "",
+              "points": [],
+              "toX": 327,
+              "toY": 319,
+              "motion": "pulse"
+            },
+            {
+              "id": "cloudShadow",
+              "kind": "ellipse",
+              "x": 745,
+              "y": 365,
+              "w": 380,
+              "h": 103,
+              "color": "#A8BFE8",
+              "text": "",
+              "points": [],
+              "toX": 745,
+              "toY": 365,
+              "motion": "still"
+            },
+            {
+              "id": "cloudLeft",
+              "kind": "ellipse",
+              "x": 730,
+              "y": 312,
+              "w": 164,
+              "h": 134,
+              "color": "#E9F3FF",
+              "text": "",
+              "points": [],
+              "toX": 730,
+              "toY": 312,
+              "motion": "still"
+            },
+            {
+              "id": "cloudTop",
+              "kind": "ellipse",
+              "x": 824,
+              "y": 246,
+              "w": 211,
+              "h": 195,
+              "color": "#F8FCFF",
+              "text": "",
+              "points": [],
+              "toX": 824,
+              "toY": 246,
+              "motion": "still"
+            },
+            {
+              "id": "cloudRight",
+              "kind": "ellipse",
+              "x": 972,
+              "y": 300,
+              "w": 168,
+              "h": 144,
+              "color": "#E9F3FF",
+              "text": "",
+              "points": [],
+              "toX": 972,
+              "toY": 300,
+              "motion": "still"
+            },
+            {
+              "id": "cloudBody",
+              "kind": "ellipse",
+              "x": 737,
+              "y": 341,
+              "w": 397,
+              "h": 113,
+              "color": "#F8FCFF",
+              "text": "",
+              "points": [],
+              "toX": 737,
+              "toY": 341,
+              "motion": "still"
+            },
+            {
+              "id": "wind1",
+              "kind": "path",
+              "x": 455,
+              "y": 285,
+              "w": 190,
+              "h": 48,
+              "color": "#BCEBFF",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  25
+                ],
+                [
+                  45,
+                  15
+                ],
+                [
+                  105,
+                  15
+                ],
+                [
+                  151,
+                  25
+                ],
+                [
+                  178,
+                  14
+                ],
+                [
+                  168,
+                  2
+                ]
+              ],
+              "toX": 535,
+              "toY": 265,
+              "motion": "move"
+            },
+            {
+              "id": "wind2",
+              "kind": "path",
+              "x": 453,
+              "y": 345,
+              "w": 196,
+              "h": 42,
+              "color": "#D5F5FF",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  55,
+                  12
+                ],
+                [
+                  118,
+                  10
+                ],
+                [
+                  160,
+                  18
+                ],
+                [
+                  175,
+                  35
+                ],
+                [
+                  190,
+                  22
+                ]
+              ],
+              "toX": 525,
+              "toY": 360,
+              "motion": "move"
+            },
+            {
+              "id": "sneeze",
+              "kind": "text",
+              "x": 445,
+              "y": 159,
+              "w": 235,
+              "h": 86,
+              "color": "#FFE39B",
+              "text": "Achoo!",
+              "points": [],
+              "toX": 445,
+              "toY": 159,
+              "motion": "pulse"
+            }
+          ]
+        }
+      },
+      {
+        "title": "Wings made of cloud",
+        "duration": 5,
+        "narration": "Whoosh! A cloud unfolds its wings and carries a little starlight away.",
+        "art": {
+          "background": "#203666",
+          "layers": [
+            {
+              "id": "star1",
+              "kind": "star",
+              "x": 103,
+              "y": 88,
+              "w": 24,
+              "h": 24,
+              "color": "#FFE9A6",
+              "text": "",
+              "points": [],
+              "toX": 103,
+              "toY": 88,
+              "motion": "pulse"
+            },
+            {
+              "id": "star2",
+              "kind": "star",
+              "x": 630,
+              "y": 62,
+              "w": 30,
+              "h": 30,
+              "color": "#FFF1BA",
+              "text": "",
+              "points": [],
+              "toX": 630,
+              "toY": 62,
+              "motion": "pulse"
+            },
+            {
+              "id": "star3",
+              "kind": "star",
+              "x": 1140,
+              "y": 280,
+              "w": 22,
+              "h": 22,
+              "color": "#FFE9A6",
+              "text": "",
+              "points": [],
+              "toX": 1140,
+              "toY": 280,
+              "motion": "pulse"
+            },
+            {
+              "id": "star4",
+              "kind": "star",
+              "x": 915,
+              "y": 526,
+              "w": 20,
+              "h": 20,
+              "color": "#B9DFFF",
+              "text": "",
+              "points": [],
+              "toX": 915,
+              "toY": 526,
+              "motion": "pulse"
+            },
+            {
+              "id": "moonGlow",
+              "kind": "ellipse",
+              "x": 65,
+              "y": 258,
+              "w": 302,
+              "h": 302,
+              "color": "#40517A",
+              "text": "",
+              "points": [],
+              "toX": 65,
+              "toY": 258,
+              "motion": "pulse"
+            },
+            {
+              "id": "moon",
+              "kind": "ellipse",
+              "x": 86,
+              "y": 279,
+              "w": 260,
+              "h": 260,
+              "color": "#FFE5A0",
+              "text": "",
+              "points": [],
+              "toX": 86,
+              "toY": 279,
+              "motion": "still"
+            },
+            {
+              "id": "crater1",
+              "kind": "ellipse",
+              "x": 117,
+              "y": 334,
+              "w": 44,
+              "h": 35,
+              "color": "#F1CE85",
+              "text": "",
+              "points": [],
+              "toX": 117,
+              "toY": 334,
+              "motion": "still"
+            },
+            {
+              "id": "crater2",
+              "kind": "ellipse",
+              "x": 146,
+              "y": 468,
+              "w": 29,
+              "h": 24,
+              "color": "#F1CE85",
+              "text": "",
+              "points": [],
+              "toX": 146,
+              "toY": 468,
+              "motion": "still"
+            },
+            {
+              "id": "eyeLeft",
+              "kind": "path",
+              "x": 196,
+              "y": 369,
+              "w": 34,
+              "h": 17,
+              "color": "#59415A",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  17
+                ],
+                [
+                  8,
+                  5
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  26,
+                  5
+                ],
+                [
+                  34,
+                  17
+                ]
+              ],
+              "toX": 196,
+              "toY": 369,
+              "motion": "still"
+            },
+            {
+              "id": "eyeRight",
+              "kind": "path",
+              "x": 273,
+              "y": 369,
+              "w": 34,
+              "h": 17,
+              "color": "#59415A",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  17
+                ],
+                [
+                  8,
+                  5
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  26,
+                  5
+                ],
+                [
+                  34,
+                  17
+                ]
+              ],
+              "toX": 273,
+              "toY": 369,
+              "motion": "still"
+            },
+            {
+              "id": "nose",
+              "kind": "ellipse",
+              "x": 244,
+              "y": 396,
+              "w": 31,
+              "h": 21,
+              "color": "#F49B87",
+              "text": "",
+              "points": [],
+              "toX": 244,
+              "toY": 396,
+              "motion": "still"
+            },
+            {
+              "id": "cheek",
+              "kind": "ellipse",
+              "x": 180,
+              "y": 407,
+              "w": 41,
+              "h": 19,
+              "color": "#F8AF94",
+              "text": "",
+              "points": [],
+              "toX": 180,
+              "toY": 407,
+              "motion": "still"
+            },
+            {
+              "id": "mouth",
+              "kind": "path",
+              "x": 232,
+              "y": 435,
+              "w": 60,
+              "h": 25,
+              "color": "#70445B",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  30,
+                  22
+                ],
+                [
+                  48,
+                  15
+                ],
+                [
+                  60,
+                  0
+                ]
+              ],
+              "toX": 232,
+              "toY": 435,
+              "motion": "still"
+            },
+            {
+              "id": "cloudLeft",
+              "kind": "ellipse",
+              "x": 419,
+              "y": 323,
+              "w": 90,
+              "h": 65,
+              "color": "#C8DDF7",
+              "text": "",
+              "points": [],
+              "toX": 363,
+              "toY": 373,
+              "motion": "move"
+            },
+            {
+              "id": "cloudTop",
+              "kind": "ellipse",
+              "x": 460,
+              "y": 291,
+              "w": 105,
+              "h": 83,
+              "color": "#E9F3FF",
+              "text": "",
+              "points": [],
+              "toX": 416,
+              "toY": 324,
+              "motion": "move"
+            },
+            {
+              "id": "cloudRight",
+              "kind": "ellipse",
+              "x": 524,
+              "y": 327,
+              "w": 75,
+              "h": 51,
+              "color": "#D9E9FF",
+              "text": "",
+              "points": [],
+              "toX": 485,
+              "toY": 366,
+              "motion": "move"
+            },
+            {
+              "id": "cloudBody",
+              "kind": "ellipse",
+              "x": 435,
+              "y": 339,
+              "w": 144,
+              "h": 48,
+              "color": "#F8FCFF",
+              "text": "",
+              "points": [],
+              "toX": 395,
+              "toY": 379,
+              "motion": "move"
+            },
+            {
+              "id": "trail1",
+              "kind": "path",
+              "x": 503,
+              "y": 332,
+              "w": 312,
+              "h": 118,
+              "color": "#A4D8FA",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  60
+                ],
+                [
+                  50,
+                  90
+                ],
+                [
+                  112,
+                  100
+                ],
+                [
+                  170,
+                  84
+                ],
+                [
+                  207,
+                  50
+                ],
+                [
+                  255,
+                  23
+                ],
+                [
+                  312,
+                  0
+                ]
+              ],
+              "toX": 503,
+              "toY": 332,
+              "motion": "still"
+            },
+            {
+              "id": "spark1",
+              "kind": "star",
+              "x": 544,
+              "y": 282,
+              "w": 40,
+              "h": 40,
+              "color": "#FFDF82",
+              "text": "",
+              "points": [],
+              "toX": 544,
+              "toY": 282,
+              "motion": "pulse"
+            },
+            {
+              "id": "spark2",
+              "kind": "star",
+              "x": 645,
+              "y": 403,
+              "w": 28,
+              "h": 28,
+              "color": "#FFF3BB",
+              "text": "",
+              "points": [],
+              "toX": 645,
+              "toY": 403,
+              "motion": "pulse"
+            },
+            {
+              "id": "planeUpper",
+              "kind": "polygon",
+              "x": 551,
+              "y": 206,
+              "w": 405,
+              "h": 184,
+              "color": "#FFFFFF",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  64
+                ],
+                [
+                  405,
+                  0
+                ],
+                [
+                  125,
+                  184
+                ]
+              ],
+              "toX": 791,
+              "toY": 76,
+              "motion": "move"
+            },
+            {
+              "id": "planeFold",
+              "kind": "polygon",
+              "x": 676,
+              "y": 206,
+              "w": 280,
+              "h": 245,
+              "color": "#87ABD9",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  184
+                ],
+                [
+                  280,
+                  0
+                ],
+                [
+                  36,
+                  245
+                ]
+              ],
+              "toX": 916,
+              "toY": 76,
+              "motion": "move"
+            },
+            {
+              "id": "planeLower",
+              "kind": "polygon",
+              "x": 712,
+              "y": 206,
+              "w": 244,
+              "h": 245,
+              "color": "#D8E9FF",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  245
+                ],
+                [
+                  244,
+                  0
+                ],
+                [
+                  54,
+                  166
+                ]
+              ],
+              "toX": 952,
+              "toY": 76,
+              "motion": "move"
+            },
+            {
+              "id": "planeWing",
+              "kind": "polygon",
+              "x": 676,
+              "y": 206,
+              "w": 280,
+              "h": 202,
+              "color": "#F4FAFF",
+              "text": "",
+              "points": [
+                [
+                  0,
+                  184
+                ],
+                [
+                  280,
+                  0
+                ],
+                [
+                  167,
+                  202
+                ]
+              ],
+              "toX": 916,
+              "toY": 76,
+              "motion": "move"
+            },
+            {
+              "id": "planeStar",
+              "kind": "star",
+              "x": 764,
+              "y": 323,
+              "w": 35,
+              "h": 35,
+              "color": "#F6C653",
+              "text": "",
+              "points": [],
+              "toX": 1004,
+              "toY": 193,
+              "motion": "move"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "model": null,
+  "params": {},
+  "patches": [],
+  "checks": [
+    {
+      "name": "Scene artwork",
+      "ok": true,
+      "detail": "Both scenes passed checks for layers, paths, motion and timing."
+    }
+  ],
+  "inference": {
+    "model": "gpt-6.2-astra",
+    "source": "desktop-chat",
+    "requestedModel": "gpt-6.2-astra",
+    "reportedModel": null,
+    "reasoningEffort": "low"
+  }
+}

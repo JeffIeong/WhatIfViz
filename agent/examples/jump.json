@@ -1,0 +1,43 @@
+{
+  "retrievedAt": "2026-12-04T14:00:40Z",
+  "question": "Could Hajimi clear a 1.04 m wall if Earth's gravity were cut in half?",
+  "limitations": "The model treats Hajimi's feet as a point in a uniform gravitational field. The launch speed and wall dimensions are assumptions. The model covers flight up to first contact.",
+  "status": "ready",
+  "answer": "Yes. At half gravity, Hajimi's feet reach about 1.241 m at the front edge and 1.387 m at the back. Hajimi is still rising across the wall, so the smallest clearance is about 20.1 cm at the front edge. Under Earth gravity the feet reach that edge at about 0.815 m and hit the wall. The horizontal and vertical displacement equations in [1] give the arrival time and height at each edge.",
+  "sources": [
+    {
+      "title": "OpenStax University Physics Volume 1 — 4.3 Projectile Motion",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+      "locator": "Section 4.3, equations (4.19), (4.21) and (4.22)"
+    }
+  ],
+  "assumptions": [
+    "Point-mass feet, equal takeoff and landing heights, constant gravity and negligible air resistance. Earth gravity is approximately 9.81 m/s².",
+    "Both jumps start at 3 m/s horizontally and 4 m/s vertically. The front of the 0.25 m wide wall is 1.25 m from takeoff."
+  ],
+  "modelId": "jump",
+  "model": null,
+  "params": {
+    "gravityRatio": 0.5,
+    "mass": 0.5,
+    "radius": 1,
+    "vx": 3,
+    "vy": 4,
+    "wallX": 1.25,
+    "wallWidth": 0.25,
+    "wallHeight": 1.04
+  },
+  "patches": [],
+  "checks": [
+    {
+      "name": "Source lookup",
+      "ok": true,
+      "detail": "The original search recorded a source link and equation numbers."
+    },
+    {
+      "name": "Two-world calculation",
+      "ok": true,
+      "detail": "Hajimi hits the front edge on Earth and clears the wall at half gravity."
+    }
+  ]
+}

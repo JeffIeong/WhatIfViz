@@ -1,0 +1,12 @@
+html {color-scheme:dark}
+.film-header {display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #343950}
+.film-header .brand {font:700 20px/1.2 system-ui,sans-serif;letter-spacing:-.7px;color:#fff3d6}
+.film-header .brand span {font:500 17px/1.2 system-ui,sans-serif;letter-spacing:0;color:#adb7d5}
+.film-header a,footer a {text-decoration:none}
+.film-header nav {display:flex;flex-wrap:wrap;gap:6px 16px}
+.film-header nav a,footer a {font:500 14px/1.5 system-ui,sans-serif;color:#c6cde6}
+.film-header nav [aria-current=page] {color:#ffe4a4;text-decoration:underline;text-underline-offset:.38em}
+.film-header a:hover,footer a:hover {color:white;text-decoration:underline}
+.film-title {font:700 clamp(25px,4vw,40px)/1.15 system-ui,sans-serif;letter-spacing:-.05em;margin:26px 0 18px;color:#fff3d6}
+footer {margin-top:30px;border-top:1px solid #343950;padding:20px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:600px){.film-header{gap:12px;padding:16px 0}.film-header nav{gap:5px 13px}.film-header nav a{font-size:13px}.film-title{margin-top:18px}}
