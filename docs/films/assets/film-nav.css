@@ -1,0 +1,40 @@
+html {color-scheme:dark}
+.film-header {display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #343950}
+.film-header .brand {font:700 20px/1.2 system-ui,sans-serif;letter-spacing:-.7px;color:#fff3d6}
+.film-header .brand span {font:500 17px/1.2 system-ui,sans-serif;letter-spacing:0;color:#adb7d5}
+.film-header a,footer a {text-decoration:none}
+.film-header nav {display:flex;flex-wrap:wrap;gap:6px 16px}
+.film-header nav a,footer a {font:500 14px/1.5 system-ui,sans-serif;color:#c6cde6}
+.film-header nav [aria-current=page] {color:#ffe4a4;text-decoration:underline;text-underline-offset:.38em}
+.film-header a:hover,footer a:hover {color:white;text-decoration:underline}
+.film-title {font:700 clamp(25px,4vw,40px)/1.15 system-ui,sans-serif;letter-spacing:-.05em;margin:26px 0 18px;color:#fff3d6}
+footer {margin-top:30px;border-top:1px solid #343950;padding:20px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+@media(max-width:600px){.film-header{gap:12px;padding:16px 0}.film-header nav{gap:5px 13px}.film-header nav a{font-size:13px}.film-title{margin-top:18px}}
+
+/* The project page supplies its own heading, navigation and frame. */
+body.embedded { padding: clamp(12px, 2vw, 24px); max-width: none }
+.embedded :is(header, footer, .film-title) { display: none }
+.embedded #catseries canvas, .embedded #catseries .experiment,
+.embedded #hajimi .settings { margin-top: 0 }
+.embedded #hajimi .settings, .embedded #catseries .experiment { padding: clamp(12px, 2vw, 20px) }
+.embedded #hajimi .settings .choices { margin-top: 12px }
+.embedded #hajimi .settings .pair, .embedded #hajimi .pair label { margin-top: 12px }
+.embedded #hajimi h2 { margin-bottom: 12px }
+.embedded #hajimi .stats { margin-top: 15px; padding: 12px 0 }
+.embedded #hajimi details { margin-top: 0 }
+.embedded #catseries .main, .embedded #hajimi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px }
+@media (min-width: 860px) {
+  .embedded #catseries .main, .embedded #hajimi { grid-template-columns: minmax(0, 1fr) 320px }
+  .embedded #hajimi .settings .pair { display: block }
+}
+@media (max-width: 570px) {
+  #hajimi .controls #clock, #catseries #time { order: 7; margin-inline: auto }
+  #hajimi .controls button, #catseries .player > .row:first-of-type button { flex: auto; padding: 8px }
+  #hajimi .settings .choices label { flex-wrap: wrap; max-width: 100% }
+  #hajimi .settings input[type=text] { max-width: 100%; font-size: 16px }
+  #hajimi .stats strong { font-size: 19px }
+}
+button, select { min-height: 44px }
+input[type=range] { min-height: 24px }
+#hajimi #hue { min-height: 8px }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid #87ecd6; outline-offset: 3px }

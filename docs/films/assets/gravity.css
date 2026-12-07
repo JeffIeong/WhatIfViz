@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:auto;background:#10132a;color:#f4f3ff;max-width:1480px;padding:0 4vw 36px;font:16px/1.55 Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:26px 0}header b{font-size:22px;color:#ffe6a0}header span{font:600 13px Arial;letter-spacing:2px;color:#afb9e3}
+#hajimi{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:28px}
+#hajimi .settings{margin:0;background:#1a1f40;padding:24px;border-radius:18px;align-self:start}
+h2{margin:0 0 20px;font-size:22px}
+button,select,input[type=text]{color:inherit;background:#2b3156;border:1px solid #424971;border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;cursor:pointer}
+input[type=text]{cursor:text;width:165px}
+button:hover{background:#393f6b}
+button[aria-pressed=true],button.btn-primary{background:#ffe094;color:#24213b;border-color:transparent;font-weight:bold}
+input{accent-color:#96e8da;cursor:pointer}
+#hajimi .settings .pair{display:block;margin-top:21px}
+#hajimi .pair label{display:block;margin-top:19px}
+#hajimi .settings .choices{gap:8px;margin-top:16px;font-size:14px}
+#hajimi .settings .choices button{padding:8px 10px}
+#hajimi .live{color:#96e8da;background:#101632;padding:12px;border-radius:10px;font-size:14px}
+#hajimi .stats{margin-top:23px;border-top:1px solid #383e61;padding:17px 0}
+#hajimi .stats div{color:#c6cde9;font-size:14px}
+#hajimi .stats strong{color:#fff2cb;font-size:23px}
+#hajimi .stats small,details,#clock{color:#b8bfdf;font-size:13px}
+#hajimi .choices label:has(#hue){width:100%}
+#hajimi #hue{flex:1;appearance:none;height:8px;border-radius:8px;background:linear-gradient(90deg,#ff6969,#ffd873,#95e679,#62ddec,#7292fc,#f784ed,#ff6969)}
+#hajimi details{margin-top:0}summary{font-size:15px}
+@media(max-width:980px){#hajimi{display:block}#hajimi .settings{margin-top:16px}#hajimi .settings .pair{display:flex}header{padding:16px 0}header span{font-size:11px}header b{font-size:18px}}

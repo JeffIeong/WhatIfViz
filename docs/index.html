@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="pill">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<title>WhatIfViz | Interactive science animations</title>
+<meta name="description" content="Explore WhatIfViz, an authoring system for interactive science animations. Change gravity, test five experiments and see how model predictions drive the story.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="WhatIfViz">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Authoring interactive animations grounded in scientific models.">
+<meta property="og:image" content="assets/share.jpg">
+<link rel="icon" href="assets/orbit.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="films/assets/characters.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="#main"><img src="assets/orbit.svg" alt="" width="38" height="38">WhatIfViz</a>
+<nav id="links" aria-label="Sections"><a href="#abstract">Abstract</a><a href="#video">Video</a><a href="#demos">Interactive demos</a><a href="#architecture">Architecture</a></nav>
+<a class="repo" href="https://github.com/JeffIeong/WhatIfViz"><img src="assets/github.svg" width="19" height="19" alt="">GitHub <span aria-hidden="true">↗</span></a>
+<button id="menu" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main id="main">
+<section class="hero" data-enter>
+<div class="wrap">
+<h1>WhatIf<span>Viz</span></h1>
+<p class="lead">Authoring interactive animations grounded in scientific models</p>
+<div class="actions">
+<a class="button primary" href="#demos"><svg viewBox="0 0 24 24"><path d="m4 4 7 17 2.4-7.6L21 11Z M14 14l6 6"/></svg>Explore demos</a>
+<a class="button" href="#video"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.8v14.4L19 12Z"/></svg>Watch video</a>
+</div>
+<div class="experiment">
+<div class="scene">
+<canvas id="sky" role="img" aria-label="Hajimi jumps toward a wall. The yellow path shows the selected gravity and the white path shows Earth gravity."></canvas>
+<div class="key"><span id="trial">0.50 g</span><span>Earth · 1 g</span></div>
+</div>
+<div class="controls">
+<label for="gravity">Gravity</label><output for="gravity" id="value">0.50 g</output>
+<input type="range" id="gravity" min="0.5" max="1" value="0.5" step="0.01" aria-label="Gravity relative to Earth">
+<span id="outcome" role="status"></span>
+<button id="play" class="button"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>Replay jump</button>
+</div></div>
+</div></section>
+<section id="abstract"><div class="wrap prose">
+<h2>Abstract</h2>
+<div><p>What if gravity were halved? A video can show one answer, but a viewer who wonders about three-quarters gravity needs a way to rerun the experiment. WhatIfViz lets authors build animated explanations that viewers can change as they watch.</p>
+<p>The system keeps model inputs, assumptions, sources and scenes together in an editable story. When an input changes, it recomputes the events that drive the animation. Authors can revise the artwork and narration, compare a baseline with a hypothetical world, and export an interactive HTML file that runs the model locally.</p>
+<p>Try <a id="example" href="#main">0.75 g in the jump above</a>. The calculated peak is 1.087 m, higher than the 1.04 m wall. But the cat’s feet reach the front edge at just 1.028 m. The animation stops at contact, before the cat can reach that peak.</p></div>
+</div></section>
+<section id="video" data-moment="iris-opens"><div class="wrap">
+<h2>Studio walkthrough</h2>
+<p class="intro">In 72 seconds, see how to inspect a model, edit a jump and preview the interactive story.</p>
+<video controls playsinline preload="none" poster="assets/poster.jpg" aria-label="WhatIfViz Studio demonstration" src="assets/walkthrough.mp4"></video>
+</div></section>
+<section id="demos"><div class="wrap">
+<h2>Interactive demos</h2>
+<p class="intro">These five standalone films each run their own model. Change an input to test a prediction.</p>
+<div class="choices" role="group" aria-label="Choose an experiment">
+<button data-film="gravity" aria-pressed="true">Half Gravity</button>
+<button data-film="moon-escape" aria-pressed="false">Moon Escape</button>
+<button data-film="earth-tunnel" aria-pressed="false">Earth Tunnel</button>
+<button data-film="ant-size" aria-pressed="false">Ant Size</button>
+<button data-film="infinite-cats" aria-pressed="false">Infinite Cats</button>
+</div>
+<div class="prompt"><p id="question" aria-live="polite">Can the cat clear the wall if you double the planet’s mass but keep its radius fixed?</p>
+<a id="open" href="films/gravity.html" target="_blank" rel="noopener">Open film ↗</a></div>
+<iframe loading="lazy" title="Half Gravity interactive film" src="films/gravity.html?embed=1" allowfullscreen></iframe>
+</div></section>
+<section id="architecture"><div class="wrap">
+<h2>System architecture</h2>
+<p class="intro">WhatIfSpec connects the author’s edits to the simulation, the timeline and the exported story.</p>
+<a class="figure" href="assets/architecture.svg" target="_blank" rel="noopener" aria-label="Open the full-size architecture diagram"><img src="assets/architecture.svg" alt="WhatIfViz system architecture from story creation through simulation and rendering to export."></a>
+<details><summary>How does WhatIfViz check scientific consistency?</summary>
+<p>The jump solver checks the height of the feet at both edges of the wall and calculates the first contact. The formula editor checks units, tests reference cases and samples 121 points across the selected interval. Authors can inspect the sources and assumptions to judge where a model applies. These checks cannot establish that the model captures every real-world effect.</p></details><a class="button enlarge" href="assets/architecture.svg" target="_blank" rel="noopener">View full diagram ↗</a>
+</div></section></main>
+<footer><div class="wrap"><a class="brand" href="#main"><img src="assets/orbit.svg" width="32" height="32" alt="">WhatIfViz</a><a href="#main">Back to top ↑</a></div></footer>
+</body></html>

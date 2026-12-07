@@ -1,0 +1,3 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<circle cx="24" cy="24" r="14.5" fill="#295ce9"/>
+<g transform="rotate(-35 24 24)" fill="none"><path d="M9 19 C-22 31 38 36 46 25 Q49 21 39 19" stroke="#fff" stroke-width="6"/><ellipse cx="24" cy="24" rx="25" ry="7" stroke="#295ce9" stroke-width="2.6"/><path d="M9 27 Q24 31 39 27" stroke="white" stroke-width="2.4"/></g><circle cx="10" cy="8" r="3" fill="#295ce9"/></svg>

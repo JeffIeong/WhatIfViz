@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{max-width:1550px;margin:auto;padding:0 4vw 36px;background:#10142a;color:#faf6eb;font:16px/1.65 Arial,sans-serif}
+header{padding:26px 0 18px;font-size:24px;font-weight:bold;color:#ffe4a4}
+header small{float:right;color:#9caddc;font:600 13px/40px Arial;letter-spacing:2px}
+button{color:#e4e9ff;background:#222a4b;border:1px solid #384068;border-radius:10px;padding:10px 15px;font:inherit;cursor:pointer}
+button:hover{background:#334066}
+button[aria-pressed=true],#play{background:#ffe2a0;color:#171e3e;font-weight:700;border-color:transparent}
+button:disabled{opacity:.45;cursor:default}
+input{accent-color:#87ecd6;cursor:pointer}
+#catseries .main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px}
+#catseries .experiment{padding:20px 22px;align-self:start;background:#1b2140;border-radius:15px}
+#catseries h2{font-size:20px;margin-bottom:20px}
+#catseries #chapters button,#catseries #options button{font-size:14px;padding:8px 12px}
+#catseries #chapters button{flex:auto}
+#catseries #voice,#catseries #restart,#catseries #play{font-size:14px}
+#catseries #voice{background:transparent;color:#d8e3f9;border-color:#4b577c}
+#catseries #readout{background:#10162f;border-radius:10px;padding:14px;font-size:15px;color:#94ebd8}
+#catseries #time,#catseries details{color:#c0c9ed;font-size:14px}
+#catseries output{color:#ffe2a0;font-weight:700}
+@media(max-width:1000px){#catseries .main{display:block}header small{letter-spacing:0;font-size:11px}header{font-size:20px}}
+@media(max-width:450px){button{padding:9px 11px}header small{display:none}}

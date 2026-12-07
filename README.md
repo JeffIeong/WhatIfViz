@@ -2,6 +2,12 @@
 
 WhatIfViz is a local, browser-based animation editor. Change gravity and watch Hajimi jump again, plot a small-angle pendulum, or ask the model to redraw a scene. A story keeps its scientific inputs, artwork, timing and narration together in an editable WhatIfSpec project.
 
+## Research project page
+
+[Open the project page locally](docs/index.html) by opening the HTML file in a browser after cloning. It includes a live gravity experiment, a narrated Studio walkthrough, five interactive films and a zoomable architecture figure. The page works without the Studio server. The static files under `docs/` can also be served from a GitHub Pages project path.
+
+Run `node qa/project-page.mjs` with Chrome installed to compare all 51 gravity settings against the Studio solver and check the responsive layout, embedded films and video playback.
+
 ## Run the studio
 
 Use Node.js 22 or later and npm. From the repository root run:

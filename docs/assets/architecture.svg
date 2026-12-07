@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="464" viewBox="0 0 1200 464" role="img" aria-labelledby="title desc">
+  <title id="title">How WhatIfViz turns a question into an interactive animation</title>
+  <desc id="desc">Authors edit a WhatIfSpec project with direct controls or validated AI edits. The model compares a baseline with a trial, and the renderer maps computed events to the scene timeline. Changing an input in the interactive HTML viewer runs the model again. The same renderer produces a fixed video or storyboard.</desc>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#142947;font-size:19px}
+      .heading{font-size:24px;font-weight:700;letter-spacing:-.55px}
+      .small{font-size:17px;fill:#465d78}
+      .label{font-size:15px;font-weight:700;letter-spacing:1.6px;fill:#405879}
+      .blue{fill:#244fc8}.teal{fill:#047568}
+      .pen,.flow,.loop{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+      .pen{stroke:#244fc8}.flow{stroke:#405879;marker-end:url(#arrow)}.loop{stroke:#008577;marker-end:url(#back)}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#405879"/></marker>
+    <marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#008577"/></marker>
+  </defs>
+  <rect width="1200" height="464" fill="white"/>
+  <!-- Authoring -->
+  <g transform="translate(15 0)">
+    <text y="57" class="label">AUTHOR</text>
+    <text y="104" class="heading">Ask a question</text>
+    <path d="M0 142Q0 127 15 127H177Q192 127 192 142V193Q192 208 177 208H45L26 224V208H15Q0 208 0 193Z" fill="#eef3ff" stroke="#c0cef4" stroke-width="1.5"/>
+    <text x="17" y="159" class="blue">“What if gravity</text>
+    <text x="17" y="185" class="blue">fell by half?”</text>
+    <g class="pen">
+      <path d="M2 259H28M2 271H28"/>
+      <circle cx="10" cy="259" r="4" fill="white"/><circle cx="21" cy="271" r="4" fill="white"/>
+      <path d="M15 299 18 308 27 311 18 314 15 323 12 314 3 311 12 308Z M26 296V302M23 299H29"/>
+    </g>
+    <text x="42" y="271">Direct controls</text>
+    <text x="42" y="318">AI-assisted edits</text>
+    <text x="42" y="342" class="small">Checked before use</text>
+  </g>
+  <path d="M219 166H260" class="flow"/>
+  <!-- Saved project and its derived state -->
+  <rect x="271" y="18" width="625" height="362" rx="17" fill="#f5f8ff" stroke="#b9c9ef" stroke-width="1.6"/>
+  <path d="M271 87H896M582 105V357" stroke="#ccd9f4" stroke-width="1.6"/>
+  <path class="pen" d="M309 39H304Q300 39 300 44V48Q300 53 295 53Q300 53 300 58V62Q300 67 304 67H309 M319 39H324Q328 39 328 44V48Q328 53 333 53Q328 53 328 58V62Q328 67 324 67H319"/>
+  <text x="346" y="61" class="heading blue">WhatIfSpec</text>
+  <text x="495" y="60" class="small">Inputs, sources, assumptions and scenes</text>
+  <text x="295" y="126" class="heading">Simulation engine</text>
+  <text x="295" y="154" class="small">Compare two sets of inputs.</text>
+  <!-- Point-mass jump: x = 3t, y = 4t − gt²/2. The baseline ends on contact. -->
+  <g transform="translate(306 172)">
+    <path d="M0 0V86H247" fill="none" stroke="#9bafcd" stroke-width="1.5"/>
+    <path d="M59 86V37H71V86" fill="#c0cde0" stroke="#798fae" stroke-width="1.5"/>
+    <path d="M0 86Q115 -68 230 86" fill="none" stroke="#244fc8" stroke-width="3.4"/>
+    <path d="M0 86Q29.5 46.67 59 47.55" fill="none" stroke="#008577" stroke-width="3.4" stroke-dasharray="6 4"/>
+    <circle cy="86" r="4" fill="#405879"/><circle cx="59" cy="47.55" r="5" fill="#008577" stroke="white" stroke-width="1.5"/>
+    <circle cx="230" cy="86" r="5" fill="#244fc8" stroke="white" stroke-width="1.5"/>
+    <text x="148" y="12" class="small blue">Trial</text><text x="80" y="64" class="small teal">Baseline</text>
+  </g>
+  <text x="295" y="303" font-weight="bold">Formula checks</text>
+  <text x="295" y="330" class="small">Units, reference cases and</text>
+  <text x="295" y="353" class="small">samples across the input range</text>
+  <circle cx="582" cy="215" r="21" fill="white" stroke="#ccd9f4" stroke-width="1.5"/>
+  <path d="M572 215H591" class="flow"/>
+  <text x="609" y="126" class="heading">Scene renderer</text>
+  <text x="609" y="154" class="small">Map events to playback time.</text>
+  <g transform="translate(610 179)">
+    <path d="M0 9H254" stroke="#aabbd6" stroke-width="2"/>
+    <g fill="#244fc8"><circle cx="8" cy="9" r="4"/><circle cx="97" cy="9" r="4"/><circle cx="238" cy="9" r="4"/></g>
+    <g fill="#adc2fa"><rect y="24" width="46" height="18" rx="4"/><rect x="50" y="24" width="76" height="18" rx="4" fill="#4871de"/><rect x="130" y="24" width="62" height="18" rx="4"/><rect x="196" y="24" width="58" height="18" rx="4"/></g>
+    <g fill="#8ed6cb"><rect y="49" width="82" height="12" rx="4"/><rect x="89" y="49" width="57" height="12" rx="4"/><rect x="151" y="49" width="96" height="12" rx="4"/></g>
+    <path d="M4 76H10L13 71 17 83 21 67 25 82 29 72 32 76H49L53 68 58 84 63 72 67 76H87L91 72 94 81 99 67 104 82 111 70 114 77H119L124 69 129 82 134 72 137 76H162L167 71 172 82 175 69 181 82 184 75H207L211 69 215 83 218 71 222 79 227 72 231 76H252" fill="none" stroke="#6b82a4" stroke-width="2"/>
+    <path d="M97 0V91" stroke="#19396e" stroke-width="2"/><path d="M90 0H104L97 9Z" fill="#19396e"/>
+  </g>
+  <text x="609" y="303" font-weight="bold">Shared timeline</text>
+  <text x="609" y="330" class="small">Scene timing links motion,</text>
+  <text x="609" y="353" class="small">captions and narration.</text>
+  <!-- Export fan-out -->
+  <path d="M896 216H922V141H949M922 216V308H949" class="flow"/>
+  <path d="M933 141H949" class="flow"/>
+  <circle cx="922" cy="216" r="4" fill="#405879"/>
+  <text x="962" y="57" class="label">OUTPUTS</text>
+  <g transform="translate(963 84)">
+    <rect width="222" height="114" rx="12" fill="#e5f8f4" stroke="#9ad8ce" stroke-width="1.5"/>
+    <rect x="17" y="17" width="37" height="26" rx="4" stroke="#047568" stroke-width="2" fill="none"/>
+    <path d="M17 25H54" stroke="#047568" stroke-width="2"/>
+    <path d="M36 31 54 41 47 43 50 51 46 53 42 45 37 50Z" fill="#047568" stroke="#e5f8f4" stroke-width="1.5"/>
+    <text x="17" y="76" class="teal" font-size="20" font-weight="bold">Interactive HTML</text>
+    <text x="17" y="100" class="small">Adjust and replay</text>
+  </g>
+  <g transform="translate(963 257)">
+    <rect width="191" height="105" rx="12" fill="#f3f6fa" stroke="#d7e0eb" stroke-width="1.5"/>
+    <rect x="17" y="15" width="37" height="26" rx="4" stroke="#405879" stroke-width="2" fill="none"/>
+    <path d="M31 21 42 28 31 35Z" fill="#405879"/>
+    <text x="17" y="68" font-weight="bold">Fixed exports</text>
+    <text x="17" y="91" class="small">MP4 or storyboard</text>
+  </g>
+  <path d="M1172 198V411Q1172 427 1156 427H444Q428 427 428 411V388" class="loop"/>
+  <rect x="573" y="405" width="462" height="42" fill="white"/>
+  <text x="804" y="433" class="teal" font-weight="bold" text-anchor="middle">Viewer changes an input and reruns the model</text>
+</svg>
