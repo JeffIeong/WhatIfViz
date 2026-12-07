@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
   <title id="title">How WhatIfViz turns a question into an interactive animation</title>
-  <desc id="desc">Authors edit a WhatIfSpec project with direct controls or validated AI edits. The model compares a baseline with a trial, and the renderer maps computed events to the scene timeline. In the interactive HTML viewer, changing gravity from 0.50 g to 0.75 g recomputes contact, updates the timeline and redraws the trial for replay. The same renderer produces a fixed video or storyboard.</desc>
+  <desc id="desc">Authors edit a WhatIfSpec project with direct controls or validated AI edits. The model compares a baseline with a trial, and the renderer maps computed events to the scene timeline. In the interactive HTML viewer, changing parameters reruns the model, updates the timeline and redraws the scene for preview or replay. The same renderer produces a fixed video or storyboard.</desc>
   <defs>
     <style>
       text{font-family:Arial,Helvetica,sans-serif;fill:#142947;font-size:19px}
@@ -97,23 +97,23 @@
   <g fill="none" stroke="#008577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M18 481H55M18 494H55"/>
     <circle cx="28" cy="481" r="5" fill="white"/><circle cx="45" cy="494" r="5" fill="white"/>
-    <path d="M316 501V473M316 501H354M318 498Q328 477 337 483M337 501V478H343V501"/>
-    <circle cx="337" cy="483" r="3" fill="#008577"/>
+    <path d="M316 472V501H354M321 493L331 482L340 487L352 474"/>
+    <circle cx="340" cy="487" r="3" fill="#008577"/>
     <path d="M613 476H647M613 486H628M634 486H647M613 496H621M627 496H647M637 470V503"/>
     <path d="M926 480A17 17 0 1 1 926 494M926 470V481H937"/>
     <path d="M940 480L950 487L940 494Z" fill="#008577"/>
   </g>
   <g font-weight="bold">
-    <text x="69" y="481" class="teal">Change gravity</text>
-    <text x="367" y="481" class="teal">Recompute flight</text>
+    <text x="69" y="481" class="teal">Change parameters</text>
+    <text x="367" y="481" class="teal">Rerun the model</text>
     <text x="660" y="481" class="teal">Update the timeline</text>
-    <text x="976" y="481" class="teal">Preview and replay</text>
+    <text x="976" y="481" class="teal">Redraw the scene</text>
   </g>
-  <text x="69" y="509" class="small">0.50 g → 0.75 g</text>
-  <text x="367" y="509" class="small">Detect wall contact.</text>
-  <text x="660" y="509" class="small">Mark impact at 0.417 s.</text>
-  <text x="976" y="509" class="small">See the cat hit the wall.</text>
-  <path d="M252 487H293" class="loop"/>
+  <text x="69" y="509" class="small">Set new input values.</text>
+  <text x="367" y="509" class="small">Recompute outcomes.</text>
+  <text x="660" y="509" class="small">Sync events to playback.</text>
+  <text x="976" y="509" class="small">Preview or replay.</text>
+  <path d="M264 487H297" class="loop"/>
   <path d="M559 487H593" class="loop"/>
-  <path d="M857 487H900" class="loop"/>
+  <path d="M861 487H900" class="loop"/>
 </svg>

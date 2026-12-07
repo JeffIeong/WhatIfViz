@@ -73,7 +73,7 @@
 <section id="architecture"><div class="wrap">
 <h2>System workflow</h2>
 <p class="intro"><strong class="spec"><img src="assets/orbit.svg" alt="" width="30" height="30">WhatIfSpec</strong> keeps the model and scenes together. In the exported story, moving a slider reruns the model and redraws the preview in the browser.</p>
-<a class="figure" href="assets/architecture.svg" target="_blank" rel="noopener" aria-label="Open the full-size architecture diagram"><img src="assets/architecture.svg" alt="Authors edit the model and scenes. In the interactive export, changing gravity from 0.50 g to 0.75 g turns a successful jump into a collision. The viewer can replay the updated scene."></a>
+<a class="figure" href="assets/architecture.svg" target="_blank" rel="noopener" aria-label="Open the full-size architecture diagram"><img src="assets/architecture.svg" alt="Authors edit the model and scenes. When viewers change parameters, the model runs again, the timeline updates and the scene redraws for preview or replay."></a>
 <details><summary>How does WhatIfViz check scientific consistency?</summary>
 <p>The jump solver checks the height of the feet at both edges of the wall and calculates the first contact. The formula editor checks units, tests reference cases and samples 121 points across the selected interval. Authors can inspect the sources and assumptions to judge where a model applies. These checks cannot establish that the model captures every real-world effect.</p></details><a class="button enlarge" href="assets/architecture.svg" target="_blank" rel="noopener">View full diagram ↗</a>
 </div></section></main>
