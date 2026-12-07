@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="464" viewBox="0 0 1200 464" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
   <title id="title">How WhatIfViz turns a question into an interactive animation</title>
-  <desc id="desc">Authors edit a WhatIfSpec project with direct controls or validated AI edits. The model compares a baseline with a trial, and the renderer maps computed events to the scene timeline. Changing an input in the interactive HTML viewer runs the model again. The same renderer produces a fixed video or storyboard.</desc>
+  <desc id="desc">Authors edit a WhatIfSpec project with direct controls or validated AI edits. The model compares a baseline with a trial, and the renderer maps computed events to the scene timeline. In the interactive HTML viewer, changing gravity from 0.50 g to 0.75 g recomputes contact, updates the timeline and redraws the trial for replay. The same renderer produces a fixed video or storyboard.</desc>
   <defs>
     <style>
       text{font-family:Arial,Helvetica,sans-serif;fill:#142947;font-size:19px}
@@ -14,7 +14,7 @@
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#405879"/></marker>
     <marker id="back" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#008577"/></marker>
   </defs>
-  <rect width="1200" height="464" fill="white"/>
+  <rect width="1200" height="550" fill="white"/>
   <!-- Authoring -->
   <g transform="translate(15 0)">
     <text y="57" class="label">AUTHOR</text>
@@ -27,7 +27,7 @@
       <circle cx="10" cy="259" r="4" fill="white"/><circle cx="21" cy="271" r="4" fill="white"/>
       <path d="M15 299 18 308 27 311 18 314 15 323 12 314 3 311 12 308Z M26 296V302M23 299H29"/>
     </g>
-    <text x="42" y="271">Direct controls</text>
+    <text x="42" y="271">Adjust the scene</text>
     <text x="42" y="318">AI-assisted edits</text>
     <text x="42" y="342" class="small">Checked before use</text>
   </g>
@@ -35,11 +35,13 @@
   <!-- Saved project and its derived state -->
   <rect x="271" y="18" width="625" height="362" rx="17" fill="#f5f8ff" stroke="#b9c9ef" stroke-width="1.6"/>
   <path d="M271 87H896M582 105V357" stroke="#ccd9f4" stroke-width="1.6"/>
-  <path class="pen" d="M309 39H304Q300 39 300 44V48Q300 53 295 53Q300 53 300 58V62Q300 67 304 67H309 M319 39H324Q328 39 328 44V48Q328 53 333 53Q328 53 328 58V62Q328 67 324 67H319"/>
+  <g transform="translate(291 30) scale(.958)">
+<circle cx="24" cy="24" r="14.5" fill="#295ce9"/>
+<g transform="rotate(-35 24 24)" fill="none"><path d="M9 19 C-22 31 38 36 46 25 Q49 21 39 19" stroke="#fff" stroke-width="6"/><ellipse cx="24" cy="24" rx="25" ry="7" stroke="#295ce9" stroke-width="2.6"/><path d="M9 27 Q24 31 39 27" stroke="white" stroke-width="2.4"/></g><circle cx="10" cy="8" r="3" fill="#295ce9"/></g>
   <text x="346" y="61" class="heading blue">WhatIfSpec</text>
   <text x="495" y="60" class="small">Inputs, sources, assumptions and scenes</text>
   <text x="295" y="126" class="heading">Simulation engine</text>
-  <text x="295" y="154" class="small">Compare two sets of inputs.</text>
+  <text x="295" y="154" class="small">Compare baseline and trial.</text>
   <!-- Point-mass jump: x = 3t, y = 4t − gt²/2. The baseline ends on contact. -->
   <g transform="translate(306 172)">
     <path d="M0 0V86H247" fill="none" stroke="#9bafcd" stroke-width="1.5"/>
@@ -79,7 +81,7 @@
     <path d="M17 25H54" stroke="#047568" stroke-width="2"/>
     <path d="M36 31 54 41 47 43 50 51 46 53 42 45 37 50Z" fill="#047568" stroke="#e5f8f4" stroke-width="1.5"/>
     <text x="17" y="76" class="teal" font-size="20" font-weight="bold">Interactive HTML</text>
-    <text x="17" y="100" class="small">Adjust and replay</text>
+    <text x="17" y="100" class="small">Runs in the browser</text>
   </g>
   <g transform="translate(963 257)">
     <rect width="191" height="105" rx="12" fill="#f3f6fa" stroke="#d7e0eb" stroke-width="1.5"/>
@@ -88,7 +90,30 @@
     <text x="17" y="68" font-weight="bold">Fixed exports</text>
     <text x="17" y="91" class="small">MP4 or storyboard</text>
   </g>
-  <path d="M1172 198V411Q1172 427 1156 427H444Q428 427 428 411V388" class="loop"/>
-  <rect x="573" y="405" width="462" height="42" fill="white"/>
-  <text x="804" y="433" class="teal" font-weight="bold" text-anchor="middle">Viewer changes an input and reruns the model</text>
+  <!-- The standalone viewer recomputes its own copy of the story. -->
+  <path d="M1172 198V397Q1172 410 1159 410H147Q134 410 134 423V448" class="loop"/>
+  <rect x="420" y="392" width="393" height="35" fill="white"/>
+  <text x="616" y="416" class="label teal" text-anchor="middle">VIEWER INTERACTION IN HTML</text>
+  <g fill="none" stroke="#008577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 481H55M18 494H55"/>
+    <circle cx="28" cy="481" r="5" fill="white"/><circle cx="45" cy="494" r="5" fill="white"/>
+    <path d="M316 501V473M316 501H354M318 498Q328 477 337 483M337 501V478H343V501"/>
+    <circle cx="337" cy="483" r="3" fill="#008577"/>
+    <path d="M613 476H647M613 486H628M634 486H647M613 496H621M627 496H647M637 470V503"/>
+    <path d="M926 480A17 17 0 1 1 926 494M926 470V481H937"/>
+    <path d="M940 480L950 487L940 494Z" fill="#008577"/>
+  </g>
+  <g font-weight="bold">
+    <text x="69" y="481" class="teal">Change gravity</text>
+    <text x="367" y="481" class="teal">Recompute flight</text>
+    <text x="660" y="481" class="teal">Update the timeline</text>
+    <text x="976" y="481" class="teal">Preview and replay</text>
+  </g>
+  <text x="69" y="509" class="small">0.50 g → 0.75 g</text>
+  <text x="367" y="509" class="small">Detect wall contact.</text>
+  <text x="660" y="509" class="small">Mark impact at 0.417 s.</text>
+  <text x="976" y="509" class="small">See the cat hit the wall.</text>
+  <path d="M252 487H293" class="loop"/>
+  <path d="M559 487H593" class="loop"/>
+  <path d="M857 487H900" class="loop"/>
 </svg>

@@ -10,8 +10,8 @@
 <meta property="og:title" content="WhatIfViz">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Authoring interactive animations grounded in scientific models.">
-<meta property="og:image" content="assets/share.jpg">
-<link rel="icon" href="assets/orbit.svg">
+<meta property="og:image" content="https://jeffieong.github.io/WhatIfViz/assets/share.jpg">
+<link rel="icon" href="assets/studio.svg">
 <link rel="stylesheet" href="style.css">
 <script defer src="films/assets/characters.js"></script>
 <script defer src="site.js"></script>
@@ -19,8 +19,8 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
-<a class="brand" href="#main"><img src="assets/orbit.svg" alt="" width="38" height="38">WhatIfViz</a>
-<nav id="links" aria-label="Sections"><a href="#abstract">Abstract</a><a href="#video">Video</a><a href="#demos">Interactive demos</a><a href="#architecture">Architecture</a></nav>
+<a class="brand" href="#main"><img src="assets/studio.svg" alt="" width="38" height="38"><span>WhatIf<span class="viz">Viz</span></span></a>
+<nav id="links" aria-label="Sections"><a href="#abstract">Abstract</a><a href="#video">Video</a><a href="#demos">Interactive demos</a><a href="#architecture">Workflow</a></nav>
 <a class="repo" href="https://github.com/JeffIeong/WhatIfViz"><img src="assets/github.svg" width="19" height="19" alt="">GitHub <span aria-hidden="true">↗</span></a>
 <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Toggle navigation"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
@@ -53,7 +53,7 @@
 </div></section>
 <section id="video" data-moment="iris-opens"><div class="wrap">
 <h2>Studio walkthrough</h2>
-<p class="intro">In 72 seconds, see how to inspect a model, edit a jump and preview the interactive story.</p>
+<p class="intro">Select, move and resize Hajimi on the canvas. Then change the physics of the jump and test the interactive story.</p>
 <video controls playsinline preload="none" poster="assets/poster.jpg" aria-label="WhatIfViz Studio demonstration" src="assets/walkthrough.mp4"></video>
 </div></section>
 <section id="demos"><div class="wrap">
@@ -71,11 +71,11 @@
 <iframe loading="lazy" title="Half Gravity interactive film" src="films/gravity.html?embed=1" allowfullscreen></iframe>
 </div></section>
 <section id="architecture"><div class="wrap">
-<h2>System architecture</h2>
-<p class="intro">WhatIfSpec connects the author’s edits to the simulation, the timeline and the exported story.</p>
-<a class="figure" href="assets/architecture.svg" target="_blank" rel="noopener" aria-label="Open the full-size architecture diagram"><img src="assets/architecture.svg" alt="WhatIfViz system architecture from story creation through simulation and rendering to export."></a>
+<h2>System workflow</h2>
+<p class="intro"><strong class="spec"><img src="assets/orbit.svg" alt="" width="30" height="30">WhatIfSpec</strong> keeps the model and scenes together. In the exported story, moving a slider reruns the model and redraws the preview in the browser.</p>
+<a class="figure" href="assets/architecture.svg" target="_blank" rel="noopener" aria-label="Open the full-size architecture diagram"><img src="assets/architecture.svg" alt="Authors edit the model and scenes. In the interactive export, changing gravity from 0.50 g to 0.75 g turns a successful jump into a collision. The viewer can replay the updated scene."></a>
 <details><summary>How does WhatIfViz check scientific consistency?</summary>
 <p>The jump solver checks the height of the feet at both edges of the wall and calculates the first contact. The formula editor checks units, tests reference cases and samples 121 points across the selected interval. Authors can inspect the sources and assumptions to judge where a model applies. These checks cannot establish that the model captures every real-world effect.</p></details><a class="button enlarge" href="assets/architecture.svg" target="_blank" rel="noopener">View full diagram ↗</a>
 </div></section></main>
-<footer><div class="wrap"><a class="brand" href="#main"><img src="assets/orbit.svg" width="32" height="32" alt="">WhatIfViz</a><a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><a class="brand" href="#main"><img src="assets/studio.svg" width="32" height="32" alt=""><span>WhatIf<span class="viz">Viz</span></span></a><a href="#main">Back to top ↑</a></div></footer>
 </body></html>

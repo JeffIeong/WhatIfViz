@@ -99,3 +99,5 @@ footer .wrap{font-size:15px}.intro{margin-bottom:22px}
 
 #video:focus-within .mo-io__stage{display:none}
 #video:focus-within .wrap *{opacity:1!important}
+.brand .viz{color:#375bee}
+.spec{display:inline-flex;align-items:center;vertical-align:middle;gap:5px;color:var(--ink);line-height:1}

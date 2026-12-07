@@ -4,7 +4,7 @@ WhatIfViz is a local, browser-based animation editor. Change gravity and watch H
 
 ## Research project page
 
-[Open the project page locally](docs/index.html) by opening the HTML file in a browser after cloning. It includes a live gravity experiment, a narrated Studio walkthrough, five interactive films and a zoomable architecture figure. The page works without the Studio server. The static files under `docs/` can also be served from a GitHub Pages project path.
+[Visit the WhatIfViz project page](https://jeffieong.github.io/WhatIfViz/) or open [docs/index.html](docs/index.html) locally after cloning. It includes a live gravity experiment, a narrated Studio walkthrough, five interactive films and a zoomable architecture figure. The page works without the Studio server. The static files under `docs/` can also be served from a GitHub Pages project path.
 
 Run `node qa/project-page.mjs` with Chrome installed to compare all 51 gravity settings against the Studio solver and check the responsive layout, embedded films and video playback.
 
