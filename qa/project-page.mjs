@@ -30,6 +30,19 @@ try {
     const gravityRatio = (50 + i) / 100
     assert.equal(label, solve({ gravityRatio }).ok ? 'Clears the wall' : 'Hits the wall', String(gravityRatio))
   })
+  // The preview must match the impact frame even when the apex precedes the wall.
+  for (const ratio of [0.98, 0.99, 1]) {
+    const preview = await page.evaluate(value => {
+      const slider = document.querySelector('#gravity')
+      slider.value = value
+      slider.dispatchEvent(new Event('input'))
+      return document.querySelector('#sky').toDataURL()
+    }, ratio)
+    await page.locator('#play').click()
+    await page.waitForFunction(() => progress === 1)
+    const impact = await page.locator('#sky').evaluate(canvas => canvas.toDataURL())
+    assert.ok(preview === impact, 'Expected the collision pose at ' + ratio + ' g')
+  }
   const buttons = await page.locator('[data-film]').all()
   assert.equal(buttons.length, 5)
   for (const button of buttons) {

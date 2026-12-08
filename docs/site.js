@@ -10,7 +10,7 @@ function jump(ratio) {
   const front = 1.25/3, back = 1.5/3
   const clear = Math.min(y(front),y(back)) > 1.04
   const end = clear ? 8/g : y(front) <= 1.04 ? front : (4+Math.sqrt(16-2*g*1.04))/g
-  return {y, end, clear, peak: Math.min(end, 4/g)}
+  return {y, end, clear, previewTime: clear ? 4/g : end}
 }
 
 function draw() {
@@ -76,7 +76,8 @@ function draw() {
   }
   arc(jump(1),'#ffffff',2,[5,7])
   arc(current,gold,w<600?2.5:3.5,w<600?[6,6]:[11,10])
-  const t = progress === null ? current.peak : current.end*progress
+  // A jump can peak before impact. Preview failed jumps at the collision.
+  const t = progress === null ? current.previewTime : current.end*progress
   const pose = t===current.end ? current.clear?'land':'bump' : 'jump'
   drawCat(ctx,start+dx*t,base-dy*current.y(t),h*.316,pose,t)
 }
